@@ -1,5 +1,3 @@
-# Welcome to the AlertLogic-event-api wiki!
-
 ###**get_event(**_event_id, customer_id, username, password, [to_json=False]_**)**  
 
 Retrieve a single event object from Alert Logic  
