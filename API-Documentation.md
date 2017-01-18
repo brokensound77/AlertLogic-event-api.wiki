@@ -20,6 +20,14 @@ Retrieve a single event object from Alert Logic
 ```python
 event = alapi.get_event(event_id, customer_id, username, password)
 print event
+
+# alternatively as json
+print event.to_json()
+
+or
+
+event_json = alapi.get_event(event_id, customer_id, username, password, to_json=True)
+print event_json
 ```
 
 
