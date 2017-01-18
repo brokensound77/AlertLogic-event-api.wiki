@@ -4,7 +4,7 @@
 
 ##Simple usage:
 ```python
-from v1_api import AlPseudoAPI
+from alapi.v1_api import AlPseudoAPI
 
 AlertLogic = AlPseudoAPI(username, password)
 ```
