@@ -1,4 +1,11 @@
-###**get_event(**_event_id, customer_id, username, password, [to_json=False]_**)**  
+Documentation and detailed usage for the API.
+
+Importing:
+```python
+from alapi import alapi
+```
+
+###**get_event(**_event_id, customer_id, username, password[, to_json=False]_**)**  
 
 Retrieve a single event object from Alert Logic  
  
@@ -10,11 +17,16 @@ Retrieve a single event object from Alert Logic
 
 **returns**: an Event object (see Event Object)  
 
+```python
+event = alapi.get_event(event_id, customer_id, username, password)
+print event
+```
+
 
 ***
 
 
-###**get_events(**_event_id, customer_id, username, password, [to_json=False]_**)**  
+###**get_events(**_event_id, customer_id, username, password[, to_json=False]_**)**  
 
 Retrieve multiple single event object from Alert Logic  
  
@@ -30,7 +42,7 @@ Retrieve multiple single event object from Alert Logic
 ***
 
 
-###**get_incident(**_incident_id, customer_id, api_key, username, password, [to_json=False]_**)**  
+###**get_incident(**_incident_id, customer_id, api_key, username, password[, to_json=False]_**)**  
 
 Retrieve a single Incident object from Alert Logic  
  
@@ -47,7 +59,7 @@ Retrieve a single Incident object from Alert Logic
 ***
 
 
-###**get_incidents(**_incident_id, customer_id, api_key, username, password, [to_json=False]_**)**  
+###**get_incidents(**_incident_id, customer_id, api_key, username, password[, to_json=False]_**)**  
 
 Retrieve multiple Incident objects from Alert Logic  
  
