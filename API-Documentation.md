@@ -5,7 +5,7 @@ Importing:
 from alapi import alapi
 ```
 
-###**get_event(**_event_id, customer_id, username, password[, to_json=False]_**)**  
+### **get_event(**_event_id, customer_id, username, password[, to_json=False]_**)**  
 
 Retrieve a single event object from Alert Logic  
  
@@ -34,7 +34,7 @@ print event_json
 ***
 
 
-###**get_events(**_event_id, customer_id, username, password[, to_json=False]_**)**  
+### **get_events(**_event_id, customer_id, username, password[, to_json=False]_**)**  
 
 Retrieve multiple single event object from Alert Logic  
  
@@ -50,7 +50,7 @@ Retrieve multiple single event object from Alert Logic
 ***
 
 
-###**get_incident(**_incident_id, customer_id, api_key, username, password[, to_json=False]_**)**  
+### **get_incident(**_incident_id, customer_id, api_key, username, password[, to_json=False]_**)**  
 
 Retrieve a single Incident object from Alert Logic  
  
@@ -67,7 +67,7 @@ Retrieve a single Incident object from Alert Logic
 ***
 
 
-###**get_incidents(**_incident_id, customer_id, api_key, username, password[, to_json=False]_**)**  
+### **get_incidents(**_incident_id, customer_id, api_key, username, password[, to_json=False]_**)**  
 
 Retrieve multiple Incident objects from Alert Logic  
  
